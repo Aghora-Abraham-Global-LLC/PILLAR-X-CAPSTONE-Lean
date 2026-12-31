@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_PILLAR_X_CAPSTONE_E7277C92C039",
+  "paperId": "pillar-x-capstone",
+  "edition": "v2.6-Quad-Synced",
+  "preprintDoi": "10.5281/zenodo.25719716",
+  "artifactFileName": "PILLAR-X-CAPSTONE-v2.6-QUAD-SYNCED.tex",
+  "artifactSha256": "5f241cdedd38e0d0ce7a54947e83eba6133d9b682e14c24abcf7f84da9b05a46",
+  "token": "tmd13-ivc:16c205fe5be1aeb44e46373ef8859376200f362b58050e62509f1814e8ef033c",
+  "chA_sha256": "beb557240ce3d5a5e26285356fcbcf57c9a3094848c8fae5acc84355d1e40180",
+  "h106": "0x1dc5979b110e217c634f36bffe4",
+  "chB_f106": "0x0f2f7a141a6e89875945d2ff645",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "b9533fdd1a8be6e6a621a100c3a0feaa295ebfcb99c29bb69eba070fcfc3c08e",
+  "sealDigestSha256": "e7277c92c0399636c90d99ba6576de65277f2e9db9d6c43f6982eaccf26c3c9b",
+  "sealEnvelope": {
+    "artifactSha256": "5f241cdedd38e0d0ce7a54947e83eba6133d9b682e14c24abcf7f84da9b05a46",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v2.6-Quad-Synced",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "b9533fdd1a8be6e6a621a100c3a0feaa295ebfcb99c29bb69eba070fcfc3c08e",
+    "paperId": "pillar-x-capstone",
+    "payloadSha256": "beb557240ce3d5a5e26285356fcbcf57c9a3094848c8fae5acc84355d1e40180",
+    "preprintDoi": "10.5281/zenodo.25719716",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Sovereign Decagon Grand Capstone on Multi-Regime Relativistic Physics, Non-Smooth Contact Mechanics, Topological Swarm Astrodynamics, and Verified Computation",
+    "token": "tmd13-ivc:16c205fe5be1aeb44e46373ef8859376200f362b58050e62509f1814e8ef033c"
+  }
+}

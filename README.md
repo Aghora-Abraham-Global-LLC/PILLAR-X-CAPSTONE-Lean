@@ -36,4 +36,3 @@ lake build PillarXExt && lake env leanchecker --fresh PillarXExt
 lake build pillar_x_audit && lake exe pillar_x_audit
 python3 verify_pillar_x.py
 sha256sum -c SHA256SUMS --quiet && echo OK
-# PILLAR-X-CAPSTONE-Lean

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 archive, please cite the monograph and archive."
+title: "Pillar X: Sovereign Decagon Grand Capstone (v2.6-Quad-Synced) -- Lean 4.36.0 Archive"
+version: "2.5.0"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25719716"
+    description: "Pillar X v2.6-Quad-Synced live preprint DOI"
+  - type: doi
+    value: "10.5281/zenodo.25829979"
+    description: "Pillar X v2.6-Quad-Synced live companion software DOI"
+  - type: doi
+    value: "10.5281/zenodo.23529386"
+    description: "Superseded Pillar X v1.0 preprint DOI"
