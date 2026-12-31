@@ -4,7 +4,7 @@
   "preprint_doi": "10.5281/zenodo.25719716",
   "preprint_status": "LIVE",
   "software_doi": "10.5281/zenodo.25829979",
-  "lean_doi": null,
+  "lean_doi": "10.5281/zenodo.25830693",
   "seal_id": "SEAL_REG_TMD13_PILLAR_X_CAPSTONE_E7277C92C039",
   "seal_sha256": "e7277c92c0399636c90d99ba6576de65277f2e9db9d6c43f6982eaccf26c3c9b",
   "tex_file": "PILLAR-X-CAPSTONE-v2.6-QUAD-SYNCED.tex",
@@ -23,14 +23,14 @@
     "bad_axioms": 0
   },
   "checks_passed": 176,
-  "open_items": [
-    "Lean 4.36.0 archive Zenodo deposit (PILLAR-X-CAPSTONE-Lean-v2.5.0.zip)"
-  ],
-  "status": "PASS_2OF3_LIVE_PRE_LEAN_DEPOSIT",
+  "open_items": [],
+  "status": "PASS_3OF3_LIVE",
   "lean_sources_unchanged_from": "PillarX.lean unchanged; PillarXAudit.lean et==48 from v2.4-Lean-Ratified; PillarXExt.lean extended g5+g6 (32->48)",
-  "lean_package_version": "v2.5.0",
+  "lean_package_version": "v2.6.0",
   "software_status": "LIVE",
   "seal_file": "pillar-x-v2.6-registry-seal.json",
   "seal_file_sha256": "aa299f20390747848d7fd5751c2612494823796aa8068c59dc79396b05d9e133",
-  "token": "tmd13-ivc:16c205fe5be1aeb44e46373ef8859376200f362b58050e62509f1814e8ef033c"
+  "token": "tmd13-ivc:16c205fe5be1aeb44e46373ef8859376200f362b58050e62509f1814e8ef033c",
+  "lean_status": "LIVE",
+  "lean_proof_sources_tag": "v2.5.0"
 }

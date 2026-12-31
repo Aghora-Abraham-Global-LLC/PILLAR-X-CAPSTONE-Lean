@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4.36.0 archive, please cite the monograph and archive."
 title: "Pillar X: Sovereign Decagon Grand Capstone (v2.6-Quad-Synced) -- Lean 4.36.0 Archive"
-version: "2.5.0"
+version: "2.6.0"
+doi: "10.5281/zenodo.25830693"
 date-released: "2026-12-31"
 license: CC-BY-4.0
 authors:
@@ -16,6 +17,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25829979"
     description: "Pillar X v2.6-Quad-Synced live companion software DOI"
+  - type: doi
+    value: "10.5281/zenodo.25830693"
+    description: "Pillar X v2.6-Quad-Synced live Lean 4.36.0 archive DOI"
   - type: doi
     value: "10.5281/zenodo.23529386"
     description: "Superseded Pillar X v1.0 preprint DOI"

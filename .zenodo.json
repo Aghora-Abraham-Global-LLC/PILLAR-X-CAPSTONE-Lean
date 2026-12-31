@@ -2,9 +2,9 @@
   "title": "Pillar X v2.6-Quad-Synced: Sovereign Decagon Grand Capstone -- Lean 4.36.0 Archive (176/176 KERNEL_ONLY)",
   "upload_type": "software",
   "license": "cc-by-4.0",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "publication_date": "2026-12-31",
-  "description": "Mathlib-free Lean 4.36.0 KERNEL_ONLY formalization of Pillar X v2.6-Quad-Synced (PillarX.lean 128 unchanged from v2.4; PillarXExt.lean extended 32->48 with g5+g6): 128/128 core PillarX.* (98 none, 4 propext, 0 Quot.sound, 26 propext+Quot.sound; SHA-256 2fccc5eaf80329c3d11da601ae6f91935b90c0d2efeae94c845094102724e3d1) + 48/48 standalone PillarXExt.lean (33 none, 3 propext, 0 Quot.sound, 12 propext+Quot.sound; SHA-256 3dc9a21a4e127b65075307c061881313f99b951c6d49e049f7ac9d6d8e1575e8); combined 176/176 KERNEL_ONLY (131/7/0/38, 0 disallowed, leanchecker --fresh replayed). LIVE Preprint DOI: 10.5281/zenodo.25719716 (.tex SHA-256 5f241cdedd38e0d0ce7a54947e83eba6133d9b682e14c24abcf7f84da9b05a46); Software DOI (LIVE): 10.5281/zenodo.25829979; Registry Seal: SEAL_REG_TMD13_PILLAR_X_CAPSTONE_E7277C92C039 (pillar-x-v2.6-registry-seal.json, SHA-256 aa299f20390747848d7fd5751c2612494823796aa8068c59dc79396b05d9e133); Lean DOI pending Zenodo deposit of this archive.",
+  "description": "Mathlib-free Lean 4.36.0 KERNEL_ONLY formalization of Pillar X v2.6-Quad-Synced (PillarX.lean 128 unchanged from v2.4; PillarXExt.lean extended 32->48 with g5+g6): 128/128 core PillarX.* (98 none, 4 propext, 0 Quot.sound, 26 propext+Quot.sound; SHA-256 2fccc5eaf80329c3d11da601ae6f91935b90c0d2efeae94c845094102724e3d1) + 48/48 standalone PillarXExt.lean (33 none, 3 propext, 0 Quot.sound, 12 propext+Quot.sound; SHA-256 3dc9a21a4e127b65075307c061881313f99b951c6d49e049f7ac9d6d8e1575e8); combined 176/176 KERNEL_ONLY (131/7/0/38, 0 disallowed, leanchecker --fresh replayed). LIVE Preprint DOI: 10.5281/zenodo.25719716 (.tex SHA-256 5f241cdedd38e0d0ce7a54947e83eba6133d9b682e14c24abcf7f84da9b05a46); Software DOI (LIVE): 10.5281/zenodo.25829979; Registry Seal: SEAL_REG_TMD13_PILLAR_X_CAPSTONE_E7277C92C039 (pillar-x-v2.6-registry-seal.json, SHA-256 aa299f20390747848d7fd5751c2612494823796aa8068c59dc79396b05d9e133); Lean DOI (LIVE): 10.5281/zenodo.25830693.",
   "creators": [
     {
       "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",

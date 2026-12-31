@@ -1,7 +1,7 @@
 # Pillar X: Sovereign Decagon Grand Capstone (Version 2.6, v2.6-Quad-Synced) -- Lean 4.36.0 Archive
 
 - **Preprint DOI (LIVE):** https://doi.org/10.5281/zenodo.25719716 (`v2.6-Quad-Synced`, `.tex` SHA-256 `5f241cdedd38e0d0ce7a54947e83eba6133d9b682e14c24abcf7f84da9b05a46`)
-- **Software DOI (LIVE):** https://doi.org/10.5281/zenodo.25829979 | **Lean DOI:** PENDING (assigned upon Zenodo deposit of this archive) | **TMD-Hash v13.0 Spec:** https://doi.org/10.5281/zenodo.25446698 (preprint-only)
+- **Software DOI (LIVE):** https://doi.org/10.5281/zenodo.25829979 | **Lean DOI (LIVE):** https://doi.org/10.5281/zenodo.25830693 | **TMD-Hash v13.0 Spec:** https://doi.org/10.5281/zenodo.25446698 (preprint-only)
 - **Registry Seal:** `SEAL_REG_TMD13_PILLAR_X_CAPSTONE_E7277C92C039` (`pillar-x-v2.6-registry-seal.json`, file SHA-256 `aa299f20390747848d7fd5751c2612494823796aa8068c59dc79396b05d9e133`, token `tmd13-ivc:16c205fe5be1aeb44e46373ef8859376200f362b58050e62509f1814e8ef033c`)
 - **Frozen Core Kernel Audit:** **128/128 `KERNEL_ONLY`** in `PillarX.*` (98 none, 4 propext, 0 Quot.sound, 26 propext+Quot.sound; 0 disallowed; 0 warnings); replayed via `lake env leanchecker PillarX`.
 - **`PillarX.lean` SHA-256:** `2fccc5eaf80329c3d11da601ae6f91935b90c0d2efeae94c845094102724e3d1`
